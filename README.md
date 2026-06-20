@@ -5,7 +5,7 @@ Ensure Python3 is installed.
 
 ```bash
 # 1. Clone the repository framework
-git clone [https://github.com/DeathPoppyTech/Contour.git](https://github.com/DeathPoppyTech/Contour.git)
+git clone https://github.com/DeathPoppyTech/Contour.git
 cd Contour
 
 # 2. Install the native GTK and WebKit system dependencies
