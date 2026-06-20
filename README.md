@@ -1,10 +1,11 @@
 ## Contour for Linux (Source Setup)
 
-To run Contour directly from the source code without compiling a heavy binary package, open your terminal and run the following command block:
+This is the installation for Contour in Linux.
+Ensure Python3 is installed.
 
 ```bash
 # 1. Clone the repository framework
-git clone [https://github.com/yourusername/Contour.git](https://github.com/yourusername/Contour.git)
+git clone [https://github.com/DeathPoppyTech/Contour.git](https://github.com/DeathPoppyTech/Contour.git)
 cd Contour
 
 # 2. Install the native GTK and WebKit system dependencies
